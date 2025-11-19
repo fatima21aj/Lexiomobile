@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <ImageView
+        android:id="@+id/imageSlide"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginBottom="24dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/lexiologo" />
+
+    <TextView
+        android:id="@+id/titleSlide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Lexio"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:textAlignment="center"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/descSlide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Learn smarter. Grow faster."
+        android:textSize="16sp"
+        android:textColor="#E0E7FF"
+        android:textAlignment="center"/>
+</LinearLayout>

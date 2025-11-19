@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Background circle (light gray) -->
+    <path
+        android:fillColor="#DDDDDD"
+        android:pathData="M12,2A10,10 0,1 1,2 12A10,10 0,0 1,12 2z" />
+
+    <!-- Image icon -->
+    <path
+        android:fillColor="#777777"
+        android:pathData="M15.5,11A1.5,1.5 0,1 1,14 12.5A1.5,1.5 0,0 1,15.5 11zM19,17.5L5,17.5 5,6.5l14,0zM17,8.5L7,8.5 7,15.5 17,15.5z" />
+
+</vector>
